@@ -2,9 +2,32 @@
 
 *a game i am making with claude cuz i am bored*
 
-A hand-aimed bullet-hell boss rush and AI satire. Fight through nine flagship
-products of GHAT CPT (The CAPTCHA, The Content Farm, The GPU Cluster, …) and
-take down their founder, **Aam Saltman**. No autopilot, no copilot.
+**Nine bosses, one founder, and you aim every shot yourself.**
+
+Aam Saltman sold the world the future on a monthly plan. To reach him you have
+to shoot your way through his company's products, from The CAPTCHA to The GPU
+Cluster.
+
+Between waves you pick upgrades like Series A and Crunch Time, or take one of
+his deals: more power now, paid for later. He remembers every deal you sign.
+
+On desktop, the fight breaks out of the game window. You, the enemies and the
+boss each get your own window spread across your monitor, and bullets cross the
+gaps where you can't see them. When Aam finally shows up, he shatters your
+window across the screen.
+
+Then there's everything else: three difficulties, challenge modes, a daily run
+everyone plays the same, a secret boss, 40 achievements and skins. You'll also
+run into a cookie banner that refuses to be rejected, fake rate limits in the
+middle of a fight, and an AI that writes a confident, wrong summary of every
+death. Want to quit? Prove you're human first.
+
+And if you're brave enough to turn it on, Aam's RAM attack will take your PC's
+real memory.
+
+**Free on Windows and in the browser.**
+
+*Satire. Aam Saltman, GHAT CPT and their products are made up.*
 
 ## Two ways to play
 
